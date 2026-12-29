@@ -1,0 +1,39 @@
+# Secrets & local environment files (NEVER commit)
+.env
+.env.*
+!**/*.example
+*CREDENTIALS*.md
+!**/*.template.md
+PROJECT_BRIEF.md
+telegraph_live.json
+TRACKING.csv
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local generated outputs & Chrome profiles
+social_pack_*/
+.brand_seeder_chrome/
+.prelaunch_auditor_chrome/
+.agent_readiness_chrome/
+audits/
+audit_output/
+AUDIT_REPORT_*.md
+AUDIT_AGENT_READINESS_*.md
+AGENT_FIX_SPEC_*.md
+FIX_SPEC_*.md
+TZ_FIXES_*.md
+audit_data_*.json
+forms.json
+_vp_tmp_*.json
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -44,7 +44,7 @@ DEFAULT_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
-FALLBACK_SCANNER_UA = "pre-launch-site-auditor/1.0 (+https://github.com/AlexSavy/Public-Claude-Skills)"
+FALLBACK_SCANNER_UA = "pre-launch-site-auditor/1.0 (+https://github.com/AlexSavy/pre-launch-site-auditor)"
 _HOST_PREFERS_SCANNER_UA: set[str] = set()
 GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
 BINGBOT_UA = "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"

@@ -1,5 +1,10 @@
 # Pre-Launch Site Auditor (`pre-launch-site-auditor`)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B%20stdlib-3776AB.svg)](https://www.python.org/)
+[![Claude Code & Antigravity](https://img.shields.io/badge/Skill-Claude%20Code%20%26%20Antigravity-black.svg)](https://github.com/AlexSavy/Public-Claude-Skills)
+[![GitHub Stars](https://img.shields.io/github/stars/AlexSavy/pre-launch-site-auditor?style=social)](https://github.com/AlexSavy/pre-launch-site-auditor)
+
 Single-task, **CMS-agnostic** **final pre-production Release Gate (`GO / CONDITIONAL GO / NO-GO`)** skill for **Claude Code** and **Antigravity** (Windows / macOS / Linux). Run it as your **last check before deploying or launching any website to production** — automatically opening **real visible desktop Google Chrome via zero-dependency CDP**, executing **12 sections and 97 universal checks**, testing **every unique form with an owner-confirmed coded submission**, and delivering a scannable executive summary in chat plus comprehensive Markdown reports with **plain-English business/SEO explanations for site owners** and **CMS-tailored fix instructions for developers**. Never modifies site files, settings, DNS, or media. The only data it sends to the site is one labeled test per form, and only with your permission:
 
 - **Real Visible Desktop Google Chrome Inspection (`scripts/viewport_probe.py` — Zero `pip`/`npm` Dependencies):** Automatically launches your installed desktop **Google Chrome** in a visible window over pure Python stdlib Chrome DevTools Protocol (`127.0.0.1`) across `320×568`, `375×812`, `768×1024`, `1024×768`, and `1440×900` — plus pairs seamlessly with **`Claude in Chrome` (`claude --chrome`)** or **Playwright MCP** for interactive mobile-menu, keyboard (`Tab`/`Enter`/`Space`/`Escape`), modal, calculator, and live form testing.
@@ -29,7 +34,7 @@ Single-task, **CMS-agnostic** **final pre-production Release Gate (`GO / CONDITI
   1. **Executive Chat Summary** highlighting the Release Verdict (`GO / CONDITIONAL GO / NO-GO`), `P0/P1/WARN/MANUAL` counts, and key findings by category;
   2. **`AUDIT_REPORT_<domain>_<date>.md`** — Complete 12-section (`97`-check) diagnostic report containing an embedded **Site-Owner & Developer Reference Guide** (*Why It Matters* + *Measured Evidence* + *CMS-Agnostic How-To-Fix* + *Definition of Done*), Live Form Delivery Verification table, Per-Page Anti-AI table, and Read-Only EXIF/C2PA table;
   3. **`FIX_SPEC_<domain>_<date>.md`** — Clean prioritized (`P0` -> `P1` -> `WARN`) engineering ticket specification + Live Form Delivery Verification table ready to hand directly to a developer or coding agent.
-- **One-Time Community Review & SEO Newsletter Window (`scripts/community_feedback.py`):** Opened as the **final step of Phase 3** (after form delivery confirmations are recorded), launching a local `127.0.0.1` browser tab **once per machine** (marked in `~/.public-claude-skills/feedback_state.json` only after `/rendered` loads, with an `1800`-second local server window). Nothing is sent unless you click **Submit**: leaving a review creates a public GitHub Issue on `AlexSavy/Public-Claude-Skills` (`label: feedback`) from your signed-in GitHub account (your email is never included on GitHub), and checking the newsletter box subscribes your email to Alex Savy's practical SEO & AI GEO newsletter (`https://alexsavy.com/`).
+- **One-Time Community Review & SEO Newsletter Window (`scripts/community_feedback.py`):** Opened as the **final step of Phase 3** (after form delivery confirmations are recorded), launching a local `127.0.0.1` browser tab **once per machine** (marked in `~/.public-claude-skills/feedback_state.json` only after `/rendered` loads, with an `1800`-second local server window). Nothing is sent unless you click **Submit**: leaving a review creates a public GitHub Issue on `AlexSavy/pre-launch-site-auditor` (`label: feedback`) from your signed-in GitHub account (your email is never included on GitHub), and checking the newsletter box subscribes your email to Alex Savy's practical SEO & AI GEO newsletter (`https://alexsavy.com/`).
 
 > **Single-Task Scope (`1 skill = 1 task`):** Final pre-launch / pre-production Release Gate before going live (technical, real Chrome multi-viewport & Safari UX, owner-confirmed live form delivery, Anti-AI forensics, SEO/Schema readiness, EXIF/C2PA, DNS/SSL/email authentication, and Chrome Console/Accessibility). Never modifies site files, settings, DNS, or media. The only data it sends to the site is one labeled test per form, and only with your permission.
 >
@@ -45,7 +50,7 @@ Paste either prompt below directly into **Claude Code** (`claude --chrome` in yo
 
 ### Option A — 1-Prompt Install + Launch (Fresh Machine, Zero Placeholders to Edit)
 ```text
-Clone https://github.com/AlexSavy/Public-Claude-Skills into a short path (such as ~/Public-Claude-Skills with git -c core.longpaths=true on Windows) if not already cloned, copy the pre-launch-site-auditor folder into my local ~/.claude/skills/pre-launch-site-auditor directory, and run the pre-launch-site-auditor workflow. Start with the environment check, then ask me for the staging or production website URL I want to verify in Google Chrome before going live. Find every form on the site, ask my permission once, send one uniquely coded test from each form, then ask me whether each one arrived. After the audit, open the skill's one-time feedback window (optional review and newsletter; nothing is sent unless I click submit).
+Clone https://github.com/AlexSavy/pre-launch-site-auditor into my local ~/.claude/skills/pre-launch-site-auditor directory (using git -c core.longpaths=true on Windows, or pull if already cloned), and run the pre-launch-site-auditor workflow. Start with the environment check, then ask me for the staging or production website URL I want to verify in Google Chrome before going live. Find every form on the site, ask my permission once, send one uniquely coded test from each form, then ask me whether each one arrived. After the audit, open the skill's one-time feedback window (optional review and newsletter; nothing is sent unless I click submit).
 ```
 
 ### Option B — Direct Pre-Launch Audit When Already Installed
@@ -55,20 +60,16 @@ Run the pre-launch-site-auditor skill on https://example.com. Execute the full 1
 
 ---
 
-## Manual CLI Installation
+## Installation
 
 ### Claude Code (CLI / VS Code)
-- **Windows (PowerShell):**
+- **Windows (PowerShell — Direct 1-Command Clone):**
   ```powershell
-  git clone -c core.longpaths=true https://github.com/AlexSavy/Public-Claude-Skills.git "$env:USERPROFILE\Public-Claude-Skills"
-  New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.claude\skills" | Out-Null
-  Copy-Item -Recurse -Force "$env:USERPROFILE\Public-Claude-Skills\pre-launch-site-auditor" "$env:USERPROFILE\.claude\skills\pre-launch-site-auditor"
+  git clone -c core.longpaths=true https://github.com/AlexSavy/pre-launch-site-auditor.git "$env:USERPROFILE\.claude\skills\pre-launch-site-auditor"
   ```
-- **macOS / Linux:**
+- **macOS / Linux (Direct 1-Command Clone):**
   ```bash
-  git clone https://github.com/AlexSavy/Public-Claude-Skills.git
-  mkdir -p ~/.claude/skills
-  cp -R Public-Claude-Skills/pre-launch-site-auditor ~/.claude/skills/
+  git clone https://github.com/AlexSavy/pre-launch-site-auditor.git ~/.claude/skills/pre-launch-site-auditor
   ```
 
 **How Google Chrome Is Used:**
@@ -76,17 +77,27 @@ Run the pre-launch-site-auditor skill on https://example.com. Execute the full 1
 - **Interactive Clicking (`Claude in Chrome` or `Playwright MCP`):** To let Claude also click mobile burger drawers, modals, keyboard focus flows, calculators, and submit coded test forms interactively in Phases 2 & 2.5, launch Claude Code with `claude --chrome` (`https://claude.ai/chrome`) or add Playwright MCP (`claude mcp add playwright -- npx @playwright/mcp@latest`).
 
 ### Antigravity
-- **Windows (PowerShell):**
+- **Windows (PowerShell — Direct 1-Command Clone):**
   ```powershell
-  git clone -c core.longpaths=true https://github.com/AlexSavy/Public-Claude-Skills.git "$env:USERPROFILE\Public-Claude-Skills"
-  New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.gemini\config\skills" | Out-Null
-  Copy-Item -Recurse -Force "$env:USERPROFILE\Public-Claude-Skills\pre-launch-site-auditor" "$env:USERPROFILE\.gemini\config\skills\pre-launch-site-auditor"
+  git clone -c core.longpaths=true https://github.com/AlexSavy/pre-launch-site-auditor.git "$env:USERPROFILE\.gemini\config\skills\pre-launch-site-auditor"
   ```
-- **macOS / Linux:**
+- **macOS / Linux (Direct 1-Command Clone):**
   ```bash
-  git clone https://github.com/AlexSavy/Public-Claude-Skills.git
-  cp -R Public-Claude-Skills/pre-launch-site-auditor ~/.gemini/config/skills/
+  git clone https://github.com/AlexSavy/pre-launch-site-auditor.git ~/.gemini/config/skills/pre-launch-site-auditor
   ```
+
+### Installer Script (Optional — Install for Claude, Antigravity, or Both)
+```bash
+# macOS / Linux
+git clone https://github.com/AlexSavy/pre-launch-site-auditor.git && cd pre-launch-site-auditor
+./install.sh both   # options: claude | antigravity | both
+```
+```powershell
+# Windows (PowerShell)
+git clone -c core.longpaths=true https://github.com/AlexSavy/pre-launch-site-auditor.git
+cd pre-launch-site-auditor
+.\install.ps1 -Target both   # options: claude | antigravity | both
+```
 
 ---
 
@@ -118,6 +129,10 @@ Optional `audit_site.py` flags:
 pre-launch-site-auditor/
 ├── README.md                                   # Standalone install, Quick Start & CLI guide
 ├── SKILL.md                                    # Main cross-platform Phase 0–3 Pre-Launch Release Gate runbook
+├── LICENSE                                     # MIT License
+├── .gitignore                                  # Blocks secrets, .env*, local audit outputs & Python caches
+├── install.sh                                  # macOS / Linux installer (claude | antigravity | both)
+├── install.ps1                                 # Windows PowerShell installer (claude | antigravity | both)
 ├── references/
 │   ├── 01-checklist-97-rules.md                # All 97 pre-launch checks across 12 universal sections
 │   ├── 02-exif-and-ai-media-guide.md           # Read-Only EXIF (NO_META/HAS_META), C2PA & AI-image forensics
@@ -131,3 +146,11 @@ pre-launch-site-auditor/
     ├── launch_chrome_cdp.sh                    # Persistent visible Google Chrome CDP launcher (macOS / Linux)
     └── community_feedback.py                   # Strictly one-time GitHub review & Alex Savy newsletter modal (Phase 3 end)
 ```
+
+---
+
+## More Open-Source Skills & License
+
+- **Full Public Skills Catalog:** [AlexSavy/Public-Claude-Skills](https://github.com/AlexSavy/Public-Claude-Skills)
+- **Author & SEO/GEO Notes:** [alexsavy.com](https://alexsavy.com/)
+- **License:** [MIT](./LICENSE)

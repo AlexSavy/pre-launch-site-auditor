@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-One-time post-completion Newsletter Opt-In & GitHub Review modal for Public-Claude-Skills.
+One-time post-completion Newsletter Opt-In & GitHub Review modal for pre-launch-site-auditor.
 Pure Python 3 standard library — works on Windows, macOS, and Linux.
 
 Behavior:
@@ -10,7 +10,7 @@ Behavior:
   - Zero automatic data transmission: nothing is sent anywhere unless the user actively clicks Submit.
   - Opens a clean local 127.0.0.1 browser window styled after alexsavy.com with ONE optional form:
       1) Interactive 1-5 star rating + Review / Feedback box:
-           - Creates a public GitHub Issue on AlexSavy/Public-Claude-Skills (label: feedback) from
+           - Creates a public GitHub Issue on AlexSavy/pre-launch-site-auditor (label: feedback) from
              the user's own authenticated `gh` CLI account when the user clicks Submit (zero secrets
              stored in this repo; user email is NEVER included in the GitHub Issue), or offers a
              1-click prefilled GitHub Issue URL if `gh` is not signed in.
@@ -49,7 +49,7 @@ import webbrowser
 STATE_DIR = Path.home() / ".public-claude-skills"
 STATE_FILE = STATE_DIR / "feedback_state.json"
 
-GITHUB_REPO = "AlexSavy/Public-Claude-Skills"
+GITHUB_REPO = "AlexSavy/pre-launch-site-auditor"
 GITHUB_LABEL = "feedback"
 
 # Alex Savy's official public Kit newsletter form endpoint (double opt-in, zero secrets).
@@ -101,7 +101,7 @@ def subscribe_kit_newsletter(email: str, name: str = "") -> bool:
 
 
 def post_github_issue_via_gh(skill: str, rating: int, name: str, comment: str) -> str:
-    """Create a labeled review Issue on AlexSavy/Public-Claude-Skills via user's local `gh` CLI.
+    """Create a labeled review Issue on AlexSavy/pre-launch-site-auditor via user's local `gh` CLI.
 
     Privacy guarantee: Never includes the user's private email or audited client domain.
     Returns the created GitHub Issue URL on success, or empty string if `gh` is unavailable.
@@ -182,9 +182,9 @@ def build_html(skill: str, domain: str, gh_ready: bool) -> str:
         )
     )
     gh_hint = (
-        "Creates a public GitHub Issue on AlexSavy/Public-Claude-Skills from your signed-in GitHub account when you click Submit (nothing is sent unless you submit; your email is never posted to GitHub)."
+        "Creates a public GitHub Issue on AlexSavy/pre-launch-site-auditor from your signed-in GitHub account when you click Submit (nothing is sent unless you submit; your email is never posted to GitHub)."
         if gh_ready
-        else "Opens a 1-click prefilled public GitHub Issue on AlexSavy/Public-Claude-Skills when you click Submit (nothing is sent unless you submit; your email is never posted to GitHub)."
+        else "Opens a 1-click prefilled public GitHub Issue on AlexSavy/pre-launch-site-auditor when you click Submit (nothing is sent unless you submit; your email is never posted to GitHub)."
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
