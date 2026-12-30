@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B%20stdlib-3776AB.svg)](https://www.python.org/)
-[![Claude Code & Antigravity](https://img.shields.io/badge/Skill-Claude%20Code%20%26%20Antigravity-black.svg)](https://github.com/AlexSavy/Public-Claude-Skills)
+[![Claude Code & Antigravity](https://img.shields.io/badge/Skill-Claude%20Code%20%26%20Antigravity-black.svg)](https://github.com/AlexSavy)
 [![GitHub Stars](https://img.shields.io/github/stars/AlexSavy/pre-launch-site-auditor?style=social)](https://github.com/AlexSavy/pre-launch-site-auditor)
 
 Single-task, **CMS-agnostic** **final pre-production Release Gate (`GO / CONDITIONAL GO / NO-GO`)** skill for **Claude Code** and **Antigravity** (Windows / macOS / Linux). Run it as your **last check before deploying or launching any website to production** — automatically opening **real visible desktop Google Chrome via zero-dependency CDP**, executing **12 sections and 97 universal checks**, testing **every unique form with an owner-confirmed coded submission**, and delivering a scannable executive summary in chat plus comprehensive Markdown reports with **plain-English business/SEO explanations for site owners** and **CMS-tailored fix instructions for developers**. Never modifies site files, settings, DNS, or media. The only data it sends to the site is one labeled test per form, and only with your permission:
@@ -34,7 +34,7 @@ Single-task, **CMS-agnostic** **final pre-production Release Gate (`GO / CONDITI
   1. **Executive Chat Summary** highlighting the Release Verdict (`GO / CONDITIONAL GO / NO-GO`), `P0/P1/WARN/MANUAL` counts, and key findings by category;
   2. **`AUDIT_REPORT_<domain>_<date>.md`** — Complete 12-section (`97`-check) diagnostic report containing an embedded **Site-Owner & Developer Reference Guide** (*Why It Matters* + *Measured Evidence* + *CMS-Agnostic How-To-Fix* + *Definition of Done*), Live Form Delivery Verification table, Per-Page Anti-AI table, and Read-Only EXIF/C2PA table;
   3. **`FIX_SPEC_<domain>_<date>.md`** — Clean prioritized (`P0` -> `P1` -> `WARN`) engineering ticket specification + Live Form Delivery Verification table ready to hand directly to a developer or coding agent.
-- **One-Time Community Review & SEO Newsletter Window (`scripts/community_feedback.py`):** Opened as the **final step of Phase 3** (after form delivery confirmations are recorded), launching a local `127.0.0.1` browser tab **once per machine** (marked in `~/.public-claude-skills/feedback_state.json` only after `/rendered` loads, with an `1800`-second local server window). Nothing is sent unless you click **Submit**: leaving a review creates a public GitHub Issue on `AlexSavy/pre-launch-site-auditor` (`label: feedback`) from your signed-in GitHub account (your email is never included on GitHub), and checking the newsletter box subscribes your email to Alex Savy's practical SEO & AI GEO newsletter (`https://alexsavy.com/`).
+- **One-Time Community Review & SEO Newsletter Window (`scripts/community_feedback.py`):** Opened as the **final step of Phase 3** (after form delivery confirmations are recorded), launching a local `127.0.0.1` browser tab **once per machine** (marked in `~/.alexsavy-skills/feedback_state.json` only after `/rendered` loads, with an `1800`-second local server window). Nothing is sent unless you click **Submit**: leaving a review creates a public GitHub Issue on `AlexSavy/pre-launch-site-auditor` (`label: feedback`) from your signed-in GitHub account (your email is never included on GitHub), and checking the newsletter box subscribes your email to Alex Savy's practical SEO & AI GEO newsletter (`https://alexsavy.com/`).
 
 > **Single-Task Scope (`1 skill = 1 task`):** Final pre-launch / pre-production Release Gate before going live (technical, real Chrome multi-viewport & Safari UX, owner-confirmed live form delivery, Anti-AI forensics, SEO/Schema readiness, EXIF/C2PA, DNS/SSL/email authentication, and Chrome Console/Accessibility). Never modifies site files, settings, DNS, or media. The only data it sends to the site is one labeled test per form, and only with your permission.
 >
@@ -151,6 +151,6 @@ pre-launch-site-auditor/
 
 ## More Open-Source Skills & License
 
-- **Full Public Skills Catalog:** [AlexSavy/Public-Claude-Skills](https://github.com/AlexSavy/Public-Claude-Skills)
+- **All Open-Source Skills:** [github.com/AlexSavy](https://github.com/AlexSavy)
 - **Author & SEO/GEO Notes:** [alexsavy.com](https://alexsavy.com/)
 - **License:** [MIT](./LICENSE)

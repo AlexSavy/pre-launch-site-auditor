@@ -4,7 +4,7 @@ One-time post-completion Newsletter Opt-In & GitHub Review modal for pre-launch-
 Pure Python 3 standard library — works on Windows, macOS, and Linux.
 
 Behavior:
-  - Strictly one-time per machine: checks ~/.public-claude-skills/feedback_state.json first.
+  - Strictly one-time per machine: checks ~/.alexsavy-skills/feedback_state.json first.
   - Marks the one-time state ONLY after the browser actually loads the page and fires POST /rendered
     (so if a browser window fails to open, the prompt is not falsely marked as shown).
   - Zero automatic data transmission: nothing is sent anywhere unless the user actively clicks Submit.
@@ -46,7 +46,7 @@ import urllib.parse
 import urllib.request
 import webbrowser
 
-STATE_DIR = Path.home() / ".public-claude-skills"
+STATE_DIR = Path.home() / ".alexsavy-skills"
 STATE_FILE = STATE_DIR / "feedback_state.json"
 
 GITHUB_REPO = "AlexSavy/pre-launch-site-auditor"
@@ -89,7 +89,7 @@ def subscribe_kit_newsletter(email: str, name: str = "") -> bool:
         headers={
             "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
             "Accept": "application/json",
-            "User-Agent": "Mozilla/5.0 (compatible; PublicClaudeSkills/1.0)",
+            "User-Agent": "Mozilla/5.0 (compatible; AlexSavySkills/1.0)",
         },
         method="POST",
     )
@@ -160,7 +160,7 @@ def post_feedback_email_webhook(webhook_url: str, payload: dict) -> bool:
             headers={
                 "Content-Type": "application/json; charset=utf-8",
                 "Accept": "application/json",
-                "User-Agent": "PublicClaudeSkills-Feedback/1.2",
+                "User-Agent": "AlexSavySkills-Feedback/1.2",
             },
             method="POST",
         )
